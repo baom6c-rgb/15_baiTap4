@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+
+</body>
+</html>
+<script>
+    function dienTich(r){
+        return Math.PI * r * r;
+    }
+    function chuVi(r){
+        return 2 * Math.PI * r;
+    }
+
+    let input = prompt("Nhap ban binh hinh tron: ")
+    let banKinh = Number(input)
+
+    if (!isNaN(banKinh) && banKinh > 0) {
+        alert ("Ban kinh:" + banKinh +
+                "\nDien tich: " + dienTich(banKinh).toFixed(2)  +
+                "\nChu vi: " + chuVi(banKinh).toFixed(2) )
+    } else {
+        alert("Vui long nhap ban kinh hop le ")
+    }
+</script>

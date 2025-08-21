@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+
+</body>
+</html>
+<script>
+    function swap(a, b) {
+        let temp = a;
+        a = b;
+        b = temp;
+        return [a, b];
+    }
+
+    let x = parseInt(prompt("Nhap so thu nhat:"));
+    let y = parseInt(prompt("Nhap so thu hai:"));
+
+    let result = swap(x, y);
+    alert("sau khi doi cho: x = " + result[0] + ", y = " + result[1]);
+</script>

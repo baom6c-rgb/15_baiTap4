@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+
+</body>
+</html>
+<script>
+    function reverseArray (arr) {
+        return arr.reverse()
+    }
+
+    let input = prompt("Nhap mang ban dau: ")
+    let numbers = input.split(",").map(Number);
+    alert("Mang ban dau: " + numbers);
+    let reversed = reverseArray(numbers);
+    alert("Mang sau khi dao nguoc: " + reversed);
+</script>

@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Kiểm tra số nguyên dương</title>
+</head>
+<body>
+
+</body>
+</html>
+<script>
+    function soNguyenDuong (n) {
+        if (Number.isInteger(n) && n > 0) {
+            return true;
+        } else {
+            return false;
+        }
+    }
+
+    let num = parseInt(prompt("Nhap mot so: "));
+    alert("Ket qua: "+ soNguyenDuong(num));
+</script>

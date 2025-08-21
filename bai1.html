@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+
+</body>
+</html>
+<script>
+    function square(number) {
+        return number * number;
+    }
+    let input = prompt("Nhập mot so de tinh binh phuong: ")
+    let num = Number(input);
+
+    if (!isNaN(num)) {
+        alert("Binh phuong cua " + num + "la: " + square(num));
+    } else {
+        alert("Vui long nhap so hop le");
+    }
+</script>
